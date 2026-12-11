@@ -1,7 +1,8 @@
 CMPP-3020-Assignment-3
-================================
+=======================
+
 INFORMATION
-================================
+
 
 PART B
 
@@ -14,9 +15,9 @@ When prompted to enter the name of a text file, type "assignment3managementsyste
 A PDF document with screenshots of a sample of test cases is located in Part-B/testCase.
 
 Location for some of Part-B's requirements:
-Inheritance - Manager and instructor class both extend the Employee class or one of its children.
-Encapsulation - All classes use private variables and getter and setter methods.
-Abstraction - Employee is an abstract class with a couple of abstract methods (ex. calculatePay)
-Polymorphism - the reportsToManager method in the Employee class is overridden in it's child classes
-Binding - the getPaid methods in the Employee class demonstrate static binding
-Runnable Interface - Both readToFile and writeToFile classes implement runnable, threading is demonstrated while reading in the text file at the start of the program
+- Inheritance, manager and instructor class both extend the Employee class or one of its children.
+- Encapsulation, all classes use private variables and getter and setter methods.
+- Abstraction, Employee is an abstract class with a couple of abstract methods (ex. calculatePay)
+- Polymorphism, the reportsToManager method in the Employee class is overridden in it's child classes
+- Binding, the getPaid methods in the Employee class demonstrate static binding
+- Runnable Interface, both readToFile and writeToFile classes implement runnable, threading is demonstrated while reading in the text file at the start of the program
