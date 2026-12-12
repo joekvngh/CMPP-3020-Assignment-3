@@ -1,0 +1,5 @@
+Manager|M001|Elena|Rostova|1982-04-15|Staff|Academic Chair|NONE|Salary:115000.00
+Manager|M002|Marcus|Chen|1985-09-02|Payroll|Payroll Manager|M001|Salary:98000.00
+Instructor|E101|David|Patel|1979-11-20|Staff|Senior Instructor|M001|Salary:88000.00|Courses:CMPP-3020, CPRG-211
+PartTimeEmployee|E102|Sarah|Jenkins|1992-06-08|Staff|Adjunct Instructor|M001|Rate:65.00|Hours:24.00
+PayrollEmployee|E103|Priya|Nair|1990-02-14|Payroll|Payroll Specialist|M002|Salary:72000.00

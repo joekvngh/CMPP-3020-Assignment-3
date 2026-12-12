@@ -1,0 +1,14 @@
+C:\Users\Carter\source\repos\Employee Management System\Employee Management System\obj\Debug\Employee Management System.csproj.AssemblyReference.cache
+C:\Users\Carter\source\repos\Employee Management System\Employee Management System\obj\Debug\Employee Management System.csproj.CoreCompileInputs.cache
+C:\Users\Carter\source\repos\Employee Management System\Employee Management System\bin\Debug\Employee Management System.exe.config
+C:\Users\Carter\source\repos\Employee Management System\Employee Management System\bin\Debug\Employee Management System.exe
+C:\Users\Carter\source\repos\Employee Management System\Employee Management System\bin\Debug\Employee Management System.pdb
+C:\Users\Carter\source\repos\Employee Management System\Employee Management System\obj\Debug\Employee Management System.exe
+C:\Users\Carter\source\repos\Employee Management System\Employee Management System\obj\Debug\Employee Management System.pdb
+C:\Users\alexd\Desktop\Employee Management System\Employee Management System\bin\Debug\Employee Management System.exe.config
+C:\Users\alexd\Desktop\Employee Management System\Employee Management System\bin\Debug\Employee Management System.exe
+C:\Users\alexd\Desktop\Employee Management System\Employee Management System\bin\Debug\Employee Management System.pdb
+C:\Users\alexd\Desktop\Employee Management System\Employee Management System\obj\Debug\Employee Management System.csproj.AssemblyReference.cache
+C:\Users\alexd\Desktop\Employee Management System\Employee Management System\obj\Debug\Employee Management System.csproj.CoreCompileInputs.cache
+C:\Users\alexd\Desktop\Employee Management System\Employee Management System\obj\Debug\Employee Management System.exe
+C:\Users\alexd\Desktop\Employee Management System\Employee Management System\obj\Debug\Employee Management System.pdb
