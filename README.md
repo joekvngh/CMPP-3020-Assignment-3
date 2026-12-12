@@ -3,21 +3,18 @@ CMPP-3020-Assignment-3
 
 INFORMATION
 
+PART A
+
+Part A contains our UML diagram in both a word document and image format.
 
 PART B
 
-The source code for part b is located in Part_b/assignmnet3managemnetsystem. In total, there are ten java files and one example text file. Assignmnet3ManagemnetSystem.java contains the main method.
+The source code for part B is located in Part-B/assignment3managementsystem. In total, there are ten java files and one example text file. Assignment3ManagementSystem.java contains the main method. More information is located in Part-B/info.txt.
 
-To build the program (requires jdk), download the github repository and open a terminal window/command prompt in the folder containing the assignment3managementsystem folder. Type "javac assignment3managementsystem/Assignment3ManagementSystem.java" into your terminal window/command prompt to generate the class files. 
-To run the compiled program, type "java assignment3managementsystem/Assignment3ManagemnetSystem"
-When prompted to enter the name of a text file, type "assignment3managementsystem/employees.txt"
+PART C
 
-A PDF document with screenshots of a sample of test cases is located in Part-B/testCase.
+Part C is located in PART-C/Employee Management System. This is our C# implementation.
 
-Location for some of Part-B's requirements:
-- Inheritance, manager and instructor class both extend the Employee class or one of its children.
-- Encapsulation, all classes use private variables and getter and setter methods.
-- Abstraction, Employee is an abstract class with a couple of abstract methods (ex. calculatePay)
-- Polymorphism, the reportsToManager method in the Employee class is overridden in it's child classes
-- Binding, the getPaid methods in the Employee class demonstrate static binding
-- Runnable Interface, both readToFile and writeToFile classes implement runnable, threading is demonstrated while reading in the text file at the start of the program
+PART D
+
+Part D contains a word document comparing and analyzing our two programs.
