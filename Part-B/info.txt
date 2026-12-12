@@ -6,7 +6,7 @@ To build the program (it requires a jdk), download the github repository and ope
 To run the compiled program, type "java assignment3managementsystem/Assignment3ManagementSystem"
 When prompted to enter the name of a text file, type "assignment3managementsystem/employees.txt"
 
-A PDF document with screenshots of a sample of test cases is located in Part-B/testCase.
+A PDF document with screenshots of a sample of test cases is located in Part-B/testCases.
 
 Location for some of Part-B's requirements:
 - Inheritance, manager and instructor class both extend the Employee class or one of its children.
